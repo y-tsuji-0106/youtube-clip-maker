@@ -1,0 +1,38 @@
+{
+  "sourceVideo": "s_XPJ583Nd0.mp4",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "clips": [
+    {
+      "startSec": 1529,
+      "endSec": 1556,
+      "chapterTitle": "Jira朝タスク連携",
+      "caption": "朝9時にJiraのタスクをClaudeが優先度付きで通知"
+    },
+    {
+      "startSec": 1604,
+      "endSec": 1631,
+      "chapterTitle": "リモートAI秘書",
+      "caption": "PCの電源不要、Claudeが常時動くAI秘書に"
+    },
+    {
+      "startSec": 1732,
+      "endSec": 1756,
+      "chapterTitle": "バグ自動解析",
+      "caption": "不具合チケット起票を起点にコード自動調査"
+    },
+    {
+      "startSec": 1770,
+      "endSec": 1793,
+      "chapterTitle": "PRレビュー自動化",
+      "caption": "PRオープンをトリガーに自動レビューが走る"
+    },
+    {
+      "startSec": 1795,
+      "endSec": 1823,
+      "chapterTitle": "実際に試した",
+      "caption": "昨日テスト済み、詳細はチームAIエージェントへ"
+    }
+  ]
+}

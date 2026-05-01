@@ -1,0 +1,25 @@
+{
+  "sourceVideo": "source.mp4",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "clips": [
+    {
+      "startSec": 12.5,
+      "endSec": 28.0,
+      "chapterTitle": "Q1: プロジェクトの背景",
+      "caption": "なぜこのリファクタを今やるのか"
+    },
+    {
+      "startSec": 145.2,
+      "endSec": 162.8,
+      "chapterTitle": "Q2: 実装の判断",
+      "caption": "結局DDDに寄せた理由はこれです"
+    },
+    {
+      "startSec": 320.0,
+      "endSec": 338.5,
+      "caption": "→ 来月の社内LTで詳細共有予定"
+    }
+  ]
+}

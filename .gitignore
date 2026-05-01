@@ -1,0 +1,10 @@
+node_modules/
+out/
+.cache/
+*.log
+.DS_Store
+public/*.mp4
+public/*.mov
+public/*.mkv
+public/*.webm
+!public/.gitkeep
